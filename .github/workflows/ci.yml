@@ -1,0 +1,35 @@
+name: CI
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install pytest
+        run: pip install pytest
+      - name: Run tests
+        run: pytest -q tests/
+      - name: Validate dataset integrity
+        run: |
+          python - <<'PY'
+          import json
+          lines = open('data/benchmark.jsonl', encoding='utf-8').read().splitlines()
+          recs = [json.loads(l) for l in lines if l.strip()]
+          assert len(recs) >= 40, len(recs)
+          pos = sum(r['label'] for r in recs)
+          assert pos == len(recs) - pos, 'dataset must be balanced'
+          cwes = {r['cwe'] for r in recs}
+          assert len(cwes) >= 5, cwes
+          for r in recs:
+              assert all(k in r for k in ('id','cwe','label','code','source_file'))
+              assert 'CWE' not in r['code'], 'label leakage in code'
+          print(f'OK: {len(recs)} records, {len(cwes)} CWEs, balanced')
+          PY

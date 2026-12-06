@@ -1,0 +1,447 @@
+[
+  {
+    "model": "qwen-plus",
+    "strategy": "zero_shot",
+    "metrics": {
+      "n": 52,
+      "tp": 20,
+      "fp": 20,
+      "tn": 6,
+      "fn": 6,
+      "invalid": 0,
+      "accuracy": 0.5,
+      "precision": 0.5,
+      "recall": 0.7692,
+      "f1": 0.6061
+    },
+    "by_cwe": {
+      "CWE121 Stack Based Buffer Overflow": {
+        "n": 12,
+        "tp": 6,
+        "fp": 6,
+        "tn": 0,
+        "fn": 0,
+        "invalid": 0,
+        "accuracy": 0.5,
+        "precision": 0.5,
+        "recall": 1.0,
+        "f1": 0.6667
+      },
+      "CWE122 Heap Based Buffer Overflow": {
+        "n": 4,
+        "tp": 2,
+        "fp": 2,
+        "tn": 0,
+        "fn": 0,
+        "invalid": 0,
+        "accuracy": 0.5,
+        "precision": 0.5,
+        "recall": 1.0,
+        "f1": 0.6667
+      },
+      "CWE134 Uncontrolled Format String": {
+        "n": 12,
+        "tp": 6,
+        "fp": 6,
+        "tn": 0,
+        "fn": 0,
+        "invalid": 0,
+        "accuracy": 0.5,
+        "precision": 0.5,
+        "recall": 1.0,
+        "f1": 0.6667
+      },
+      "CWE190 Integer Overflow": {
+        "n": 12,
+        "tp": 0,
+        "fp": 0,
+        "tn": 6,
+        "fn": 6,
+        "invalid": 0,
+        "accuracy": 0.5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "CWE78 OS Command Injection": {
+        "n": 12,
+        "tp": 6,
+        "fp": 6,
+        "tn": 0,
+        "fn": 0,
+        "invalid": 0,
+        "accuracy": 0.5,
+        "precision": 0.5,
+        "recall": 1.0,
+        "f1": 0.6667
+      }
+    },
+    "pair_consistency": {
+      "pairs": 26,
+      "both_correct": 0,
+      "both_flagged": 20,
+      "both_clean": 6,
+      "inverted_or_split": 0,
+      "consistency": 0.0
+    },
+    "api_calls": 0,
+    "tokens": 0,
+    "seconds": 0.0
+  },
+  {
+    "model": "qwen-plus",
+    "strategy": "role_expert",
+    "metrics": {
+      "n": 52,
+      "tp": 21,
+      "fp": 20,
+      "tn": 6,
+      "fn": 5,
+      "invalid": 0,
+      "accuracy": 0.5192,
+      "precision": 0.5122,
+      "recall": 0.8077,
+      "f1": 0.6269
+    },
+    "by_cwe": {
+      "CWE121 Stack Based Buffer Overflow": {
+        "n": 12,
+        "tp": 6,
+        "fp": 6,
+        "tn": 0,
+        "fn": 0,
+        "invalid": 0,
+        "accuracy": 0.5,
+        "precision": 0.5,
+        "recall": 1.0,
+        "f1": 0.6667
+      },
+      "CWE122 Heap Based Buffer Overflow": {
+        "n": 4,
+        "tp": 2,
+        "fp": 2,
+        "tn": 0,
+        "fn": 0,
+        "invalid": 0,
+        "accuracy": 0.5,
+        "precision": 0.5,
+        "recall": 1.0,
+        "f1": 0.6667
+      },
+      "CWE134 Uncontrolled Format String": {
+        "n": 12,
+        "tp": 6,
+        "fp": 6,
+        "tn": 0,
+        "fn": 0,
+        "invalid": 0,
+        "accuracy": 0.5,
+        "precision": 0.5,
+        "recall": 1.0,
+        "f1": 0.6667
+      },
+      "CWE190 Integer Overflow": {
+        "n": 12,
+        "tp": 1,
+        "fp": 0,
+        "tn": 6,
+        "fn": 5,
+        "invalid": 0,
+        "accuracy": 0.5833,
+        "precision": 1.0,
+        "recall": 0.1667,
+        "f1": 0.2857
+      },
+      "CWE78 OS Command Injection": {
+        "n": 12,
+        "tp": 6,
+        "fp": 6,
+        "tn": 0,
+        "fn": 0,
+        "invalid": 0,
+        "accuracy": 0.5,
+        "precision": 0.5,
+        "recall": 1.0,
+        "f1": 0.6667
+      }
+    },
+    "pair_consistency": {
+      "pairs": 26,
+      "both_correct": 1,
+      "both_flagged": 20,
+      "both_clean": 5,
+      "inverted_or_split": 0,
+      "consistency": 0.0385
+    },
+    "api_calls": 0,
+    "tokens": 0,
+    "seconds": 0.0
+  },
+  {
+    "model": "qwen-plus",
+    "strategy": "few_shot",
+    "metrics": {
+      "n": 52,
+      "tp": 21,
+      "fp": 20,
+      "tn": 6,
+      "fn": 5,
+      "invalid": 0,
+      "accuracy": 0.5192,
+      "precision": 0.5122,
+      "recall": 0.8077,
+      "f1": 0.6269
+    },
+    "by_cwe": {
+      "CWE121 Stack Based Buffer Overflow": {
+        "n": 12,
+        "tp": 6,
+        "fp": 6,
+        "tn": 0,
+        "fn": 0,
+        "invalid": 0,
+        "accuracy": 0.5,
+        "precision": 0.5,
+        "recall": 1.0,
+        "f1": 0.6667
+      },
+      "CWE122 Heap Based Buffer Overflow": {
+        "n": 4,
+        "tp": 2,
+        "fp": 2,
+        "tn": 0,
+        "fn": 0,
+        "invalid": 0,
+        "accuracy": 0.5,
+        "precision": 0.5,
+        "recall": 1.0,
+        "f1": 0.6667
+      },
+      "CWE134 Uncontrolled Format String": {
+        "n": 12,
+        "tp": 6,
+        "fp": 6,
+        "tn": 0,
+        "fn": 0,
+        "invalid": 0,
+        "accuracy": 0.5,
+        "precision": 0.5,
+        "recall": 1.0,
+        "f1": 0.6667
+      },
+      "CWE190 Integer Overflow": {
+        "n": 12,
+        "tp": 1,
+        "fp": 0,
+        "tn": 6,
+        "fn": 5,
+        "invalid": 0,
+        "accuracy": 0.5833,
+        "precision": 1.0,
+        "recall": 0.1667,
+        "f1": 0.2857
+      },
+      "CWE78 OS Command Injection": {
+        "n": 12,
+        "tp": 6,
+        "fp": 6,
+        "tn": 0,
+        "fn": 0,
+        "invalid": 0,
+        "accuracy": 0.5,
+        "precision": 0.5,
+        "recall": 1.0,
+        "f1": 0.6667
+      }
+    },
+    "pair_consistency": {
+      "pairs": 26,
+      "both_correct": 1,
+      "both_flagged": 20,
+      "both_clean": 5,
+      "inverted_or_split": 0,
+      "consistency": 0.0385
+    },
+    "api_calls": 0,
+    "tokens": 0,
+    "seconds": 0.0
+  },
+  {
+    "model": "qwen-plus",
+    "strategy": "chain_of_thought",
+    "metrics": {
+      "n": 52,
+      "tp": 17,
+      "fp": 9,
+      "tn": 17,
+      "fn": 9,
+      "invalid": 0,
+      "accuracy": 0.6538,
+      "precision": 0.6538,
+      "recall": 0.6538,
+      "f1": 0.6538
+    },
+    "by_cwe": {
+      "CWE121 Stack Based Buffer Overflow": {
+        "n": 12,
+        "tp": 6,
+        "fp": 0,
+        "tn": 6,
+        "fn": 0,
+        "invalid": 0,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "CWE122 Heap Based Buffer Overflow": {
+        "n": 4,
+        "tp": 2,
+        "fp": 0,
+        "tn": 2,
+        "fn": 0,
+        "invalid": 0,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "CWE134 Uncontrolled Format String": {
+        "n": 12,
+        "tp": 6,
+        "fp": 3,
+        "tn": 3,
+        "fn": 0,
+        "invalid": 0,
+        "accuracy": 0.75,
+        "precision": 0.6667,
+        "recall": 1.0,
+        "f1": 0.8
+      },
+      "CWE190 Integer Overflow": {
+        "n": 12,
+        "tp": 2,
+        "fp": 0,
+        "tn": 6,
+        "fn": 4,
+        "invalid": 0,
+        "accuracy": 0.6667,
+        "precision": 1.0,
+        "recall": 0.3333,
+        "f1": 0.5
+      },
+      "CWE78 OS Command Injection": {
+        "n": 12,
+        "tp": 1,
+        "fp": 6,
+        "tn": 0,
+        "fn": 5,
+        "invalid": 0,
+        "accuracy": 0.0833,
+        "precision": 0.1429,
+        "recall": 0.1667,
+        "f1": 0.1538
+      }
+    },
+    "pair_consistency": {
+      "pairs": 26,
+      "both_correct": 13,
+      "both_flagged": 4,
+      "both_clean": 4,
+      "inverted_or_split": 5,
+      "consistency": 0.5
+    },
+    "api_calls": 0,
+    "tokens": 0,
+    "seconds": 0.0
+  },
+  {
+    "model": "qwen-plus",
+    "strategy": "cwe_guided",
+    "metrics": {
+      "n": 52,
+      "tp": 20,
+      "fp": 20,
+      "tn": 6,
+      "fn": 6,
+      "invalid": 0,
+      "accuracy": 0.5,
+      "precision": 0.5,
+      "recall": 0.7692,
+      "f1": 0.6061
+    },
+    "by_cwe": {
+      "CWE121 Stack Based Buffer Overflow": {
+        "n": 12,
+        "tp": 6,
+        "fp": 6,
+        "tn": 0,
+        "fn": 0,
+        "invalid": 0,
+        "accuracy": 0.5,
+        "precision": 0.5,
+        "recall": 1.0,
+        "f1": 0.6667
+      },
+      "CWE122 Heap Based Buffer Overflow": {
+        "n": 4,
+        "tp": 2,
+        "fp": 2,
+        "tn": 0,
+        "fn": 0,
+        "invalid": 0,
+        "accuracy": 0.5,
+        "precision": 0.5,
+        "recall": 1.0,
+        "f1": 0.6667
+      },
+      "CWE134 Uncontrolled Format String": {
+        "n": 12,
+        "tp": 6,
+        "fp": 6,
+        "tn": 0,
+        "fn": 0,
+        "invalid": 0,
+        "accuracy": 0.5,
+        "precision": 0.5,
+        "recall": 1.0,
+        "f1": 0.6667
+      },
+      "CWE190 Integer Overflow": {
+        "n": 12,
+        "tp": 0,
+        "fp": 0,
+        "tn": 6,
+        "fn": 6,
+        "invalid": 0,
+        "accuracy": 0.5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "CWE78 OS Command Injection": {
+        "n": 12,
+        "tp": 6,
+        "fp": 6,
+        "tn": 0,
+        "fn": 0,
+        "invalid": 0,
+        "accuracy": 0.5,
+        "precision": 0.5,
+        "recall": 1.0,
+        "f1": 0.6667
+      }
+    },
+    "pair_consistency": {
+      "pairs": 26,
+      "both_correct": 0,
+      "both_flagged": 20,
+      "both_clean": 6,
+      "inverted_or_split": 0,
+      "consistency": 0.0
+    },
+    "api_calls": 0,
+    "tokens": 0,
+    "seconds": 0.0
+  }
+]

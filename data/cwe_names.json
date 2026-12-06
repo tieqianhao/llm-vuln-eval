@@ -1,0 +1,61 @@
+{
+  "CWE122_Heap_Based_Buffer_Overflow": [
+    "CWE122_Heap_Based_Buffer_Overflow__char_type_overrun_memcpy_01.c",
+    "CWE122_Heap_Based_Buffer_Overflow__char_type_overrun_memmove_01.c"
+  ],
+  "CWE134_Uncontrolled_Format_String": [
+    "CWE134_Uncontrolled_Format_String__char_connect_socket_fprintf_01.c",
+    "CWE134_Uncontrolled_Format_String__char_connect_socket_printf_01.c",
+    "CWE134_Uncontrolled_Format_String__char_connect_socket_snprintf_01.c",
+    "CWE134_Uncontrolled_Format_String__char_connect_socket_vfprintf_01.c",
+    "CWE134_Uncontrolled_Format_String__char_connect_socket_vprintf_01.c",
+    "CWE134_Uncontrolled_Format_String__char_connect_socket_w32_vsnprintf_01.c",
+    "CWE134_Uncontrolled_Format_String__char_console_fprintf_01.c",
+    "CWE134_Uncontrolled_Format_String__char_console_printf_01.c",
+    "CWE134_Uncontrolled_Format_String__char_console_snprintf_01.c",
+    "CWE134_Uncontrolled_Format_String__char_console_vfprintf_01.c",
+    "CWE134_Uncontrolled_Format_String__char_console_vprintf_01.c"
+  ],
+  "CWE190_Integer_Overflow": [
+    "CWE190_Integer_Overflow__char_fscanf_add_01.c",
+    "CWE190_Integer_Overflow__char_fscanf_multiply_01.c",
+    "CWE190_Integer_Overflow__char_fscanf_square_01.c",
+    "CWE190_Integer_Overflow__char_max_add_01.c",
+    "CWE190_Integer_Overflow__char_max_multiply_01.c",
+    "CWE190_Integer_Overflow__char_max_square_01.c",
+    "CWE190_Integer_Overflow__char_rand_add_01.c",
+    "CWE190_Integer_Overflow__char_rand_multiply_01.c",
+    "CWE190_Integer_Overflow__char_rand_square_01.c",
+    "CWE190_Integer_Overflow__int64_t_fscanf_add_01.c",
+    "CWE190_Integer_Overflow__int64_t_fscanf_multiply_01.c"
+  ],
+  "CWE121_Stack_Based_Buffer_Overflow": [
+    "CWE121_Stack_Based_Buffer_Overflow__CWE129_connect_socket_01.c",
+    "CWE121_Stack_Based_Buffer_Overflow__CWE129_fgets_01.c",
+    "CWE121_Stack_Based_Buffer_Overflow__CWE129_fscanf_01.c",
+    "CWE121_Stack_Based_Buffer_Overflow__CWE129_large_01.c",
+    "CWE121_Stack_Based_Buffer_Overflow__CWE129_listen_socket_01.c",
+    "CWE121_Stack_Based_Buffer_Overflow__CWE129_rand_01.c",
+    "CWE121_Stack_Based_Buffer_Overflow__CWE131_loop_01.c",
+    "CWE121_Stack_Based_Buffer_Overflow__CWE131_memcpy_01.c",
+    "CWE121_Stack_Based_Buffer_Overflow__CWE131_memmove_01.c",
+    "CWE121_Stack_Based_Buffer_Overflow__CWE135_01.c",
+    "CWE121_Stack_Based_Buffer_Overflow__CWE193_char_alloca_cpy_01.c",
+    "CWE121_Stack_Based_Buffer_Overflow__char_type_overrun_memcpy_01.c",
+    "CWE121_Stack_Based_Buffer_Overflow__char_type_overrun_memmove_01.c"
+  ],
+  "CWE78_OS_Command_Injection": [
+    "CWE78_OS_Command_Injection__char_connect_socket_execl_01.c",
+    "CWE78_OS_Command_Injection__char_connect_socket_execlp_01.c",
+    "CWE78_OS_Command_Injection__char_connect_socket_popen_01.c",
+    "CWE78_OS_Command_Injection__char_connect_socket_system_01.c",
+    "CWE78_OS_Command_Injection__char_connect_socket_w32_execv_01.c",
+    "CWE78_OS_Command_Injection__char_connect_socket_w32_execvp_01.c",
+    "CWE78_OS_Command_Injection__char_connect_socket_w32_spawnlp_01.c",
+    "CWE78_OS_Command_Injection__char_connect_socket_w32_spawnv_01.c",
+    "CWE78_OS_Command_Injection__char_connect_socket_w32_spawnvp_01.c",
+    "CWE78_OS_Command_Injection__char_connect_socket_w32spawnl_01.c",
+    "CWE78_OS_Command_Injection__char_console_execl_01.c",
+    "CWE78_OS_Command_Injection__char_console_execlp_01.c"
+  ]
+}
