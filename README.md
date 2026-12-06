@@ -98,3 +98,14 @@ python tools/build_dataset.py        # 提取并脱敏函数 -> data/benchmark.j
 ```bash
 python -m unittest discover -s tests -v
 ```
+
+## 作品集导航
+
+本项目是安全求职作品集的一部分，其余项目按能力链条组织：
+
+- **[cve-labs](https://github.com/tieqianhao/cve-labs)** — 四个校招高频 CVE 的真实复现（Shiro-550 / Log4Shell / Fastjson / Spring4Shell），Docker 靶标 + 手写利用 + 检测规则
+- **[mini-vulnscan](https://github.com/tieqianhao/mini-vulnscan)** — 零依赖 Web 漏洞扫描器：同源爬虫 + 指纹 + SQLi/XSS 探测 + 目录爆破
+- **[pentest-report-generator](https://github.com/tieqianhao/pentest-report-generator)** — 渗透报告生成器：一份 Markdown 渲染出企业级 HTML / DOCX / PDF 交付件
+- **[sec-interview-bank](https://github.com/tieqianhao/sec-interview-bank)** — 300 题安全岗面试题库，每题含答案 / 追问链 / 踩坑点
+
+完整作品集、求职方向与技术主线见 [GitHub 主页](https://github.com/tieqianhao)。
